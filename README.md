@@ -44,27 +44,18 @@ A Python full-stack application designed to automatically compile, format, and g
 * **Repository:** [Sashank096/unanimous](https://github.com/Sashank096/unanimous)
 
 ---
-
-## 📊 GitHub Stats:
+![Animated Divider](https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/bars/divider_dual_energy_tracks.svg)
 
 ### 📊 Vital Statistics
 
-\<p align="center">   \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=Sashank096&theme=radical](https://github-readme-streak-stats.herokuapp.com/?user=Sashank096\&theme=radical)" alt="GitHub Streak Stats" /> \</p>
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Sashank096&theme=radical)
 
-\<p align="center">   \<img src="[https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Sashank096&theme=radical](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Sashank096\&theme=radical)" alt="GitHub Profile Contribution Summary" /> \</p>
+![GitHub Profile Summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Sashank096&theme=radical)
 
-\<p align="center">
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=Sashank096&label=PROFILE%20VIEWS&color=36BCF7&style=flat-square](https://komarev.com/ghpvc/?username=Sashank096\&label=PROFILE%20VIEWS\&color=36BCF7\&style=flat-square)" alt="Profile Views" />
-\</p>
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Code%20Time-Always%20Learning-blue?style=flat](https://img.shields.io/badge/Code%20Time-Always%20Learning-blue?style=flat)" alt="Code Time" />
-\</p>
+![Code Time](https://img.shields.io/badge/Code%20Time-Always%20Learning-blue?style=flat)
 
-\<p align="center">
-&#x20; \<img src="[https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/bars/divider_dual_energy_tracks.svg](https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/bars/divider_dual_energy_tracks.svg)" width="100%" alt="Animated Divider" />
-\</p>
-
+![Animated Divider](https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/bars/divider_dual_energy_tracks.svg)
 
 ---
 
