@@ -47,9 +47,24 @@ A Python full-stack application designed to automatically compile, format, and g
 
 ## 📊 GitHub Stats:
 
-![](https://github-readme-stats.shion.dev/api?username=Sashank096&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=Sashank096&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Sashank096&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+### 📊 Vital Statistics
+
+\<p align="center">   \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=Sashank096&theme=radical](https://github-readme-streak-stats.herokuapp.com/?user=Sashank096\&theme=radical)" alt="GitHub Streak Stats" /> \</p>
+
+\<p align="center">   \<img src="[https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Sashank096&theme=radical](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Sashank096\&theme=radical)" alt="GitHub Profile Contribution Summary" /> \</p>
+
+\<p align="center">
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=Sashank096&label=PROFILE%20VIEWS&color=36BCF7&style=flat-square](https://komarev.com/ghpvc/?username=Sashank096\&label=PROFILE%20VIEWS\&color=36BCF7\&style=flat-square)" alt="Profile Views" />
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/Code%20Time-Always%20Learning-blue?style=flat](https://img.shields.io/badge/Code%20Time-Always%20Learning-blue?style=flat)" alt="Code Time" />
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/bars/divider_dual_energy_tracks.svg](https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/bars/divider_dual_energy_tracks.svg)" width="100%" alt="Animated Divider" />
+\</p>
+
 
 ---
 
